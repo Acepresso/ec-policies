@@ -30,6 +30,8 @@ rules:
       ignore:
         files:
           - policy/lib/oci/oci.rego
+    policy-rule-metadata:
+      level: error
   style:
     todo-comment:
       # We use TODO comments through out the code base to indicate work that
